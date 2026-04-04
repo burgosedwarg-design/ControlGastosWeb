@@ -2,7 +2,8 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Registro de Gastos</title>
+    <title>Control de Gastos</title>
+
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -14,6 +15,7 @@
             height: 100vh;
             margin: 0;
         }
+
         .container {
             background-color: #000000cc;
             padding: 30px;
@@ -21,16 +23,19 @@
             width: 400px;
             box-shadow: 0 0 20px #f5d300;
         }
+
         h2 {
             color: #f5d300;
             text-align: center;
             margin-bottom: 20px;
         }
+
         label {
             display: block;
             margin-top: 10px;
             font-weight: bold;
         }
+
         input, select, textarea {
             width: 100%;
             padding: 10px;
@@ -40,6 +45,7 @@
             background-color: #1c1c1c;
             color: #fff;
         }
+
         button {
             margin-top: 20px;
             padding: 12px;
@@ -52,17 +58,35 @@
             cursor: pointer;
             font-size: 16px;
         }
+
         button:hover {
             background-color: #e6c200;
         }
+
+        .link-container {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .link-container a {
+            color: #f5d300;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .link-container a:hover {
+            text-decoration: underline;
+        }
     </style>
 </head>
+
 <body>
+
     <div class="container">
+
         <h2>Registrar Gasto</h2>
 
-        <!-- AQUÍ ESTÁ LA CORRECCIÓN -->
-        <form action="./procesarformulario" method="post">
+        <form action="procesarformulario" method="post">
 
             <label for="nombre">Nombre:</label>
             <input type="text" id="nombre" name="nombre" required>
@@ -85,6 +109,13 @@
             <button type="submit">Registrar Gasto</button>
 
         </form>
+
+        <!-- NUEVO: NAVEGACIÓN -->
+        <div class="link-container">
+            <a href="listargastos">Ver lista de gastos</a>
+        </div>
+
     </div>
+
 </body>
 </html>

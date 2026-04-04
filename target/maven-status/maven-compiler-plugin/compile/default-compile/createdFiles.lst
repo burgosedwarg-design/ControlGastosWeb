@@ -1,1 +1,5 @@
 com\mycompany\controlgastoswebf\ProcesarFormulario.class
+com\mycompany\controlgastoswebf\dao\GastoDAO.class
+com\mycompany\controlgastoswebf\modelo\Gasto.class
+com\mycompany\controlgastoswebf\ListarGastos.class
+com\mycompany\controlgastoswebf\Conexion.class
